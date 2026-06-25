@@ -92,7 +92,7 @@ _ReSharper*/
 # ------------------------------
 # GitHub Copilot agent files
 # ------------------------------
-.github/agents/
+.github/agents/*
 
 # Do not ignore migration source files by default.
 # If using SQL migration bundles/artifacts, ignore only generated binaries.

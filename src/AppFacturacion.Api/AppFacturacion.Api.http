@@ -1,0 +1,73 @@
+@AppFacturacion.Api_HostAddress = http://localhost:5208
+
+### Usuarios - Crear
+POST {{AppFacturacion.Api_HostAddress}}/api/v1/usuarios
+Content-Type: application/json
+
+{
+	"nombre": "Admin Principal",
+	"correo": "admin@facturacion.local",
+	"password": "Admin1234!",
+	"rol": "Administrador"
+}
+
+### Usuarios - Obtener por Id
+GET {{AppFacturacion.Api_HostAddress}}/api/v1/usuarios/1
+Accept: application/json
+
+### Usuarios - Listado paginado
+GET {{AppFacturacion.Api_HostAddress}}/api/v1/usuarios?pageNumber=1&pageSize=10&search=admin&estado=true
+Accept: application/json
+
+### Usuarios - Actualizar
+PUT {{AppFacturacion.Api_HostAddress}}/api/v1/usuarios/1
+Content-Type: application/json
+
+{
+	"nombre": "Administrador General",
+	"correo": "admin@facturacion.local",
+	"password": "Admin1234!",
+	"rol": "Administrador",
+	"estado": true
+}
+
+### Usuarios - Delete lógico (Estado = false)
+DELETE {{AppFacturacion.Api_HostAddress}}/api/v1/usuarios/1
+
+### Clientes - Crear
+POST {{AppFacturacion.Api_HostAddress}}/api/v1/clientes
+Content-Type: application/json
+
+{
+	"cedula": "0102030405",
+	"nombre": "Cliente Demo",
+	"telefono": "0991234567",
+	"direccion": "Av. Principal",
+	"correo": "cliente@correo.com"
+}
+
+### Clientes - Obtener por Id
+GET {{AppFacturacion.Api_HostAddress}}/api/v1/clientes/1
+Accept: application/json
+
+### Clientes - Listado paginado
+GET {{AppFacturacion.Api_HostAddress}}/api/v1/clientes?pageNumber=1&pageSize=10&search=0102&estado=true
+Accept: application/json
+
+### Clientes - Actualizar
+PUT {{AppFacturacion.Api_HostAddress}}/api/v1/clientes/1
+Content-Type: application/json
+
+{
+	"cedula": "0102030405",
+	"nombre": "Cliente Actualizado",
+	"telefono": "0991234567",
+	"direccion": "Av. Secundaria",
+	"correo": "cliente.actualizado@correo.com",
+	"estado": true
+}
+
+### Clientes - Delete lógico (Estado = false)
+DELETE {{AppFacturacion.Api_HostAddress}}/api/v1/clientes/1
+
+###

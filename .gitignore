@@ -1,0 +1,98 @@
+# ------------------------------
+# Build outputs
+# ------------------------------
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+artifacts/
+
+# ------------------------------
+# User-specific files
+# ------------------------------
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ------------------------------
+# Visual Studio / VS
+# ------------------------------
+.vs/
+
+# ------------------------------
+# VS Code
+# ------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ------------------------------
+# Rider / JetBrains
+# ------------------------------
+.idea/
+*.sln.iml
+
+# ------------------------------
+# NuGet
+# ------------------------------
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# ------------------------------
+# Logs and diagnostics
+# ------------------------------
+*.log
+*.tlog
+*.tmp
+*.temp
+TestResults/
+BenchmarkDotNet.Artifacts/
+
+# ------------------------------
+# Coverage / test artifacts
+# ------------------------------
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+*.trx
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ------------------------------
+# Local environment and secrets
+# ------------------------------
+.env
+.env.*
+secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+
+# ------------------------------
+# Tooling caches
+# ------------------------------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ------------------------------
+# GitHub Copilot agent files
+# ------------------------------
+.github/agents/
+
+# Do not ignore migration source files by default.
+# If using SQL migration bundles/artifacts, ignore only generated binaries.

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AppFacturacion.Api/AppFacturacion.Api.csproj" />
+    <Project Path="src/AppFacturacion.Application/AppFacturacion.Application.csproj" />
+    <Project Path="src/AppFacturacion.Domain/AppFacturacion.Domain.csproj" />
+    <Project Path="src/AppFacturacion.Infrastructure/AppFacturacion.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AppFacturacion.IntegrationTests/AppFacturacion.IntegrationTests.csproj" />
+    <Project Path="tests/AppFacturacion.UnitTests/AppFacturacion.UnitTests.csproj" />
+  </Folder>
+</Solution>
